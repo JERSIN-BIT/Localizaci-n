@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Localización</string>
+    <string name="title_ejercicio1">Ejercicio 1: Seguimiento y Haversine</string>
+    <string name="title_ejercicio2">Ejercicio 2: Alerta de Proximidad</string>
+    <string name="title_ejercicio3">Ejercicio 3: Simulación de Ruta</string>
+    <string name="title_ejercicio4">Ejercicio 4: Geocodificación Inversa</string>
+    <string name="title_ejercicio5">Ejercicio 5: Configuración de Precisión</string>
+    <string name="btn_ejercicio1">Ir a Ejercicio 1</string>
+    <string name="btn_ejercicio2">Ir a Ejercicio 2</string>
+    <string name="btn_ejercicio3">Ir a Ejercicio 3</string>
+    <string name="btn_ejercicio4">Ir a Ejercicio 4</string>
+    <string name="btn_ejercicio5">Ir a Ejercicio 5</string>
+</resources>

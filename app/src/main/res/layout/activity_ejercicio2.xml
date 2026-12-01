@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/title_ejercicio2"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvTargetInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Punto Destino: No definido (se usará la primera ubicación o el botón)"
+        android:textSize="14sp"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnSetTargetHere"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Establecer mi ubicación actual como Destino"
+        android:layout_marginBottom="12dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+        <TextView
+            android:id="@+id/tvSalida2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monitoreando proximidad...\n"
+            android:fontFamily="monospace"
+            android:textSize="14sp"/>
+    </ScrollView>
+</LinearLayout>
